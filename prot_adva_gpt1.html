@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sheriff | Advanced Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="img/svg" href="https://seekicon.com/free-icon-download/portfolio_3.svg" />
+  <style>
+  *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+  font-family:sans-serif;
+}
+
+
+body{
+  background:#0f2027;
+  color:white;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.5);
+  backdrop-filter:blur(10px);
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  transition:0.4s;
+}
+
+nav a:hover{
+  color:#00f5ff;
+  transform:translateY(-5px);
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  padding:0 10%;
+}
+
+.hero-left h2{
+  font-size:3rem;
+}
+
+/* TEXT ANIMATION */
+.animate-text{
+  animation:slideIn 2s ease forwards;
+}
+
+@keyframes slideIn{
+  from{
+    opacity:0;
+    transform:translateX(-100px);
+  }
+  to{
+    opacity:1;
+    transform:translateX(0);
+  }
+}
+
+/* BUTTON */
+.btn{
+  margin-top:20px;
+  padding:10px 30px;
+  border:none;
+  background:#00f5ff;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  background:white;
+  color:black;
+}
+
+/* FLOATING IMAGE */
+.hero-right img{
+  width:250px;
+  border-radius:50%;
+  animation:float 3s ease-in-out infinite;
+  object-fit: cover;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0);}
+}
+
+/* SKILLS */
+.skills{
+  padding:100px 10%;
+}
+
+.bar{
+  background:#333;
+  height:10px;
+  margin:10px 0 30px;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.bar span{
+  display:block;
+  height:100%;
+  background:#00f5ff;
+  animation:fill 3s forwards;
+}
+
+.html{ width:90%; }
+.css{ width:85%; }
+.python{ width:75%; }
+
+@keyframes fill{
+  from{width:0;}
+}
+
+/* PROJECT CARDS */
+.projects{
+  padding:100px 10%;
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  flex:1;
+  padding:50px;
+  background:#1c1c1c;
+  text-align:center;
+  transition:0.5s;
+}
+
+.card:hover{
+  transform:rotateY(15deg) scale(1.05);
+  background:#00f5ff;
+  color:black;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Sheriff.dev</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <h2 class="animate-text">Hi, I'm Sheriff</h2>
+    <p>Creative Full Stack Developer</p>
+    <button class="btn">Hire Me</button>
+  </div>
+
+  <div class="hero-right">
+    <img src="WhatsApp Image 2026-02-23 at 11.40.27 AM.jpeg" height="250px" width="250px" alt="profile">
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill-box">
+    <p>HTML</p>
+    <div class="bar"><span class="html"></span></div>
+  </div>
+
+  <div class="skill-box">
+    <p>CSS</p>
+    <div class="bar"><span class="css"></span></div>
+  </div>
+
+  <div class="skill-box">
+    <p>Python</p>
+    <div class="bar"><span class="python"></span></div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <div class="card">Project 1</div>
+  <div class="card">Project 2</div>
+  <div class="card">Project 3</div>
+</section>
+
+</body>
+</html>
